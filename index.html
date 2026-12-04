@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TC RAIBA Steinach – Tennis im Wipptal seit 1974</title>
+  <meta name="description" content="Tennisclub RAIBA Steinach am Brenner: Sandplätze, Kinder- und Mannschaftstraining, Online-Platzbuchung und Tenniscafe – Tennis für alle Generationen seit 1974.">
+  <meta name="theme-color" content="#0b241c">
+  <link rel="icon" href="logo/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/archivo-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Symbole (Logo + Icons) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="ballclip"><circle cx="60" cy="60" r="54"/></clipPath>
+  </defs>
+  <symbol id="mark" viewBox="0 0 120 120">
+    <circle cx="60" cy="60" r="54" fill="#d6f450"/>
+    <path clip-path="url(#ballclip)" d="M100 14 C 64 6, 30 28, 50 54 S 58 104, 16 104" fill="none" stroke="#0b241c" stroke-width="9" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.2 5.8c3.2 2.9 3.2 9.5 0 12.4M18.8 5.8c-3.2 2.9-3.2 9.5 0 12.4" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7.5V12l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3" fill="currentColor"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.2a10 10 0 0 0 5.3 5.3l1.2-2 4 1.5v3a2 2 0 0 1-2 2A15.5 15.5 0 0 1 4.5 5.5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4.5 7 7.5 6 7.5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3.5 9.5 12 4.5l8.5 5M5.5 10v7M10 10v7M14 10v7M18.5 10v7M3.5 19.5h17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 10h16M8.5 3.5v4M15.5 3.5v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 19.5c.6-3.3 3-5 6-5s5.4 1.7 6 5M16 5.2a3.4 3.4 0 0 1 0 6.6M17.5 14.7c2 .6 3.2 2.3 3.5 4.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 11v5.5M12 7.6v.1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+<!-- ===================== Kopfzeile ===================== -->
+<header class="site-header" id="kopf">
+  <nav class="nav" aria-label="Hauptnavigation">
+    <a class="brand" href="#start" aria-label="TC RAIBA Steinach – zur Startseite">
+      <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+      <span class="brand-word"><small>TC RAIBA</small><b>STEINACH</b></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#aktuelles">Aktuelles</a></li>
+      <li><a href="#preise">Preise</a></li>
+      <li><a href="#training">Training</a></li>
+      <li><a href="#tenniscafe">Tenniscafe</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#verein">Verein</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <a class="btn btn--ball btn--sm" href="http://steinach.tennisplatz.info" target="_blank" rel="noopener">
+      Platz buchen <span class="btn-ic"><svg class="icon"><use href="#i-arrow"/></svg></span>
+    </a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menue" aria-label="Menü öffnen">
+      <svg class="icon"><use href="#i-menu"/></svg>
+    </button>
+  </nav>
+</header>
+
+<div class="mobile-menu" id="menue" aria-hidden="true">
+  <ul>
+    <li><a class="mm-link display" href="#aktuelles">Aktuelles <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+    <li><a class="mm-link display" href="#preise">Preise <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+    <li><a class="mm-link display" href="#training">Training <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+    <li><a class="mm-link display" href="#tenniscafe">Tenniscafe <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+    <li><a class="mm-link display" href="#galerie">Galerie <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+    <li><a class="mm-link display" href="#verein">Verein <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+    <li><a class="mm-link display" href="#kontakt">Kontakt <svg class="icon"><use href="#i-arrow"/></svg></a></li>
+  </ul>
+  <a class="btn btn--ball" href="http://steinach.tennisplatz.info" target="_blank" rel="noopener">
+    Platz online buchen <span class="btn-ic"><svg class="icon"><use href="#i-arrow"/></svg></span>
+  </a>
+</div>
+
+<main id="inhalt">
+
+<!-- ===================== Hero ===================== -->
+<section class="hero" id="start">
+  <div class="hero-inner">
+    <img class="hero-bg" src="img/aufschlag.jpg" alt="" fetchpriority="high">
+    <div class="hero-content">
+      <div>
+        <span class="label on-dark"><span>Tennisclub<span class="hide-sm"> · Steinach am Brenner</span> · seit 1974</span></span>
+        <h1 class="hero-title display">
+          <span>Spiel.</span>
+          <span>Satz.</span>
+          <span class="hl">Steinach.</span>
+        </h1>
+        <p class="hero-text">Vier Sandplätze, ein Tenniscafe mit Terrasse und ein Verein, in dem Kinder, Jugendliche und Erwachsene gemeinsam spielen – mitten im Wipptal.</p>
+        <div class="hero-actions">
+          <a class="btn btn--ball" href="http://steinach.tennisplatz.info" target="_blank" rel="noopener">
+            Platz online buchen <span class="btn-ic"><svg class="icon"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="btn btn--glass" href="#preise">
+            Saisonkarten &amp; Preise <span class="btn-ic"><svg class="icon"><use href="#i-arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat stat--glass">
+          <div class="stat-top"><svg class="icon"><use href="#i-ball"/></svg> 50-Jahr-Jubiläum gefeiert im August 2024</div>
+          <div><b>1974</b><small>gegründet</small></div>
+        </div>
+        <div class="stat stat--light">
+          <div class="stat-top"><svg class="icon"><use href="#i-users"/></svg> Von den Kids bis zu den 35+</div>
+          <div><b>6</b><small>Mannschaften in der TTV-Meisterschaft</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Laufband ===================== -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-band">
+    <div class="ticker-track">
+      <div class="ticker-item display">
+        <span>Platz buchen</span><svg class="icon"><use href="#i-ball"/></svg>
+        <span>Kindertraining</span><svg class="icon"><use href="#i-ball"/></svg>
+        <span>Meisterschaft</span><svg class="icon"><use href="#i-ball"/></svg>
+        <span>Forderungspyramide</span><svg class="icon"><use href="#i-ball"/></svg>
+        <span>Tenniscafe</span><svg class="icon"><use href="#i-ball"/></svg>
+        <span>Kinderturnier</span><svg class="icon"><use href="#i-ball"/></svg>
+      </div>
+      <div class="ticker-item display">
+        <span>Platz buchen</span><svg class="icon"><use href="#i-ball"/></svg>
+        <span>Kindertraining</span><svg class="icon"><use href="#i-ball"/></svg>
+        <span>Meisterschaft</span><svg class="icon"><use href="#i-ball"/></svg>
+        <span>Forderungspyramide</span><svg class="icon"><use href="#i-ball"/></svg>
+        <span>Tenniscafe</span><svg class="icon"><use href="#i-ball"/></svg>
+        <span>Kinderturnier</span><svg class="icon"><use href="#i-ball"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== Wer wir sind ===================== -->
+<section class="statement" id="club">
+  <div class="wrap">
+    <span class="label" data-reveal>Wer wir sind</span>
+    <p class="statement-text display" data-reveal data-delay="1">
+      Fair Play, Gemeinschaft
+      <span class="pill-img" role="img" aria-label="Handschlag am Netz" style="background-image:url(img/fairplay.jpg)"></span>
+      und die Freude am Spiel – vom ersten Ballkontakt
+      <span class="pill-img" role="img" aria-label="Kind beim Vorhandschlag" style="background-image:url(img/kids-vorhand.jpg)"></span>
+      bis zum Meisterschaftsmatch.
+    </p>
+    <p class="statement-sub" data-reveal data-delay="2">Seit über 50 Jahren ist der TC RAIBA Steinach ein Treffpunkt für alle, die gerne Tennis spielen – egal ob mit sechs oder sechzig.</p>
+  </div>
+  <div class="notch" aria-hidden="true"><svg><use href="#mark"/></svg></div>
+</section>
+
+<!-- ===================== Angebot ===================== -->
+<section class="section offer" id="angebot">
+  <div class="wrap">
+    <div class="section-head">
+      <div data-reveal>
+        <span class="label">Für jede Generation</span>
+        <h2 class="h2 display">Dein Platz<br>im Club.</h2>
+      </div>
+      <p class="lead" data-reveal data-delay="1">Ob erstes Kindertraining, Meisterschaft oder ein lockeres Match nach der Arbeit – bei uns findet jede Altersklasse ihren Platz.</p>
+    </div>
+    <div class="cards3">
+      <a class="pcard pcard--clay" href="#training" data-reveal>
+        <img src="img/kids-vorhand.jpg" alt="Mädchen spielt eine Vorhand auf dem Sandplatz" loading="lazy">
+        <div class="pcard-glass">
+          <span class="chip">Kids &amp; Jugend</span>
+          <h3 class="display">Vom ersten Ball zum Matchball</h3>
+          <p>Kindertraining, Kinderturnier und eine eigene Jugendmannschaft. Kinder im Training zahlen nur 5&nbsp;€ Mitgliedsbeitrag.</p>
+        </div>
+      </a>
+      <a class="pcard pcard--pine" href="#training" data-reveal data-delay="1">
+        <img src="img/vereinsmeisterschaft.jpg" alt="Zwei Spieler geben sich am Netz die Hand, dahinter die Berge" loading="lazy" style="object-position:47% 50%">
+        <div class="pcard-glass">
+          <span class="chip">Meisterschaft</span>
+          <h3 class="display">Im Team um Punkte spielen</h3>
+          <p>Fünf Erwachsenen-Mannschaften von der Allgemeinen Klasse bis 35+ – dazu die vereinsinterne Forderungspyramide.</p>
+        </div>
+      </a>
+      <a class="pcard pcard--green" href="#preise" data-reveal data-delay="2">
+        <img src="img/fairplay.jpg" alt="Spieler geben sich nach dem Match am Netz die Hand" loading="lazy">
+        <div class="pcard-glass">
+          <span class="chip">Freizeit</span>
+          <h3 class="display">Einfach mal spielen</h3>
+          <p>Saisonkarte lösen, Platz online buchen – und nach dem Match auf die Terrasse ins Tenniscafe.</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Aktuelles ===================== -->
+<section class="section" id="aktuelles" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <div data-reveal>
+        <span class="label">Aktuelles</span>
+        <h2 class="h2 display">Neues aus<br>dem Club.</h2>
+      </div>
+      <a class="btn btn--line" href="#downloads" data-reveal data-delay="1">
+        Alle Downloads <span class="btn-ic"><svg class="icon"><use href="#i-download"/></svg></span>
+      </a>
+    </div>
+
+    <div class="news-grid">
+      <article class="news news--feature" data-reveal>
+        <div class="news-body">
+          <div class="news-meta"><span class="dot"></span> Saison 2026 · Herren &amp; Damen</div>
+          <h3 class="display">Forderungs&shy;pyramide – jetzt auch für Damen</h3>
+          <p>Auch heuer gibt es wieder die vereinsinterne Forderungspyramide – diese Saison erstmals auch für unsere Damen. Die Sieger bekommen für die Saison 2027 eine Saisonkarte!</p>
+          <a class="link-arrow" href="https://www.tc-steinach.at/gallery/Forderungspyramide_Herren_2025.pdf" target="_blank" rel="noopener">Wie melde ich mich an? <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="pyramid" aria-hidden="true">
+          <div><span class="top">1</span></div>
+          <div><span>2</span><span>3</span></div>
+          <div><span>4</span><span>5</span><span>6</span></div>
+          <div><span>7</span><span>8</span><span>9</span><span>10</span></div>
+        </div>
+      </article>
+
+      <article class="news" data-reveal data-delay="1">
+        <div class="news-media"><img src="img/tenniscafe-aussen.jpg" alt="Das Tenniscafe von außen mit Terrasse über den Plätzen" loading="lazy"></div>
+        <div class="news-body">
+          <div class="news-meta"><span class="dot"></span> 11. April 2026</div>
+          <h3 class="display">Das Tenniscafe hat wieder geöffnet</h3>
+          <p>Neuer Pächter ist Kamil Berdis – Öffnungszeiten und Kontakt findest du weiter unten.</p>
+          <a class="link-arrow" href="#tenniscafe">Zum Tenniscafe <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <article class="news" data-reveal data-delay="2">
+        <div class="news-media"><img src="img/jubilaeum-2024.jpg" alt="Einladungsplakat zur Jubiläumsfeier 50 Jahre TC RAIBA Steinach" loading="lazy" style="object-position:50% 12%"></div>
+        <div class="news-body">
+          <div class="news-meta"><span class="dot"></span> Rückblick · 24. August 2024</div>
+          <h3 class="display">50 Jahre TC RAIBA Steinach</h3>
+          <p>Watterturnier, Doppelbewerb und eine große Jubiläumsfeier: So haben wir 1974–2024 gefeiert.</p>
+          <a class="link-arrow" href="#galerie">Zur Galerie <svg class="icon"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="downloads" id="downloads" data-reveal>
+      <div>
+        <h3 class="display">Downloads</h3>
+        <p>Alle Infos zum Nachlesen – Ausschreibung, Schließsystem und die Anleitung für die Online-Buchung.</p>
+      </div>
+      <ul class="dl-list">
+        <li><a href="https://www.tc-steinach.at/gallery/Ausschreibung%202026%20Steinach.pdf" target="_blank" rel="noopener"><span class="dl-ic"><svg class="icon"><use href="#i-download"/></svg></span><span>Ausschreibung 2026<small>PDF</small></span></a></li>
+        <li><a href="https://www.tc-steinach.at/gallery/leitfaden%20platzreservierung.pdf" target="_blank" rel="noopener"><span class="dl-ic"><svg class="icon"><use href="#i-download"/></svg></span><span>Hilfe für Registrierung &amp; Online-Buchung<small>PDF</small></span></a></li>
+        <li><a href="https://www.tc-steinach.at/gallery/Schlies%C3%9Fystem%20Info%20Mitglieder.pdf" target="_blank" rel="noopener"><span class="dl-ic"><svg class="icon"><use href="#i-download"/></svg></span><span>Schließsystem – Info für Mitglieder<small>PDF</small></span></a></li>
+        <li><a href="https://www.tc-steinach.at/gallery/Bericht%2024.pdf" target="_blank" rel="noopener"><span class="dl-ic"><svg class="icon"><use href="#i-download"/></svg></span><span>Bericht „Steinach Aktuell“<small>PDF</small></span></a></li>
+        <li><a href="https://www.tc-steinach.at/gallery/einverst%C3%A4ndniserkl%C3%A4rung%20zum%20datenschutz%20tc%20steinach.pdf" target="_blank" rel="noopener"><span class="dl-ic"><svg class="icon"><use href="#i-download"/></svg></span><span>Einverständniserklärung Datenschutz<small>PDF</small></span></a></li>
+        <li><a href="https://www.tc-steinach.at/gallery/Forderungspyramide_Herren_2025.pdf" target="_blank" rel="noopener"><span class="dl-ic"><svg class="icon"><use href="#i-download"/></svg></span><span>Forderungspyramide – Anmeldung<small>PDF</small></span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Preise ===================== -->
+<section class="section" id="preise" style="background:var(--sand)">
+  <div class="wrap">
+    <div class="prices">
+      <div class="prices-intro" data-reveal>
+        <span class="label">Saison 2026</span>
+        <h2 class="h2 display">Preise &amp; Saison&shy;karten.</h2>
+        <p class="lead">Mit der Saisonkarte spielst du die ganze Saison – oder du mietest einen Platz einfach stundenweise.</p>
+        <div class="rules">
+          <div class="rule"><svg class="icon"><use href="#i-clock"/></svg><span><b>Doppelstunde (Single)</b>nur bis 17:00 Uhr reservieren</span></div>
+          <div class="rule"><svg class="icon"><use href="#i-users"/></svg><span><b>Eintragung für Kinder</b>(bis Jhg. 2010) bitte nur bis 17:00 Uhr</span></div>
+          <div class="rule"><svg class="icon"><use href="#i-info"/></svg><span><b>Online-Buchung über eTENNIS</b>Die Registrierung läuft wie im Vorjahr – die Anleitung findest du in den Downloads.</span></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="price-grid">
+          <div class="price price--wide price--ball" data-reveal>
+            <div>
+              <span class="chip">Stundenweise</span>
+              <div class="price-name" style="margin-top:14px">Platzmiete pro Stunde</div>
+              <div class="price-note" style="color:var(--pine)">Online buchen und losspielen</div>
+            </div>
+            <div class="price-amount display">15<sup>€</sup><small>/ Std.</small></div>
+          </div>
+          <div class="price" data-reveal>
+            <div class="price-top"><div><div class="price-name">Erwachsene</div><div class="price-note">Saisonkarte 2026</div></div></div>
+            <div class="price-amount display">150<sup>€</sup></div>
+          </div>
+          <div class="price" data-reveal data-delay="1">
+            <div class="price-top"><div><div class="price-name">Partnerkarte</div><div class="price-note">Ehepartner, Lebensgefährtin oder Lebensgefährte</div></div></div>
+            <div class="price-amount display">100<sup>€</sup></div>
+          </div>
+          <div class="price" data-reveal>
+            <div class="price-top"><div><div class="price-name">Studierende</div><div class="price-note">Saisonkarte 2026</div></div></div>
+            <div class="price-amount display">100<sup>€</sup></div>
+          </div>
+          <div class="price" data-reveal data-delay="1">
+            <div class="price-top"><div><div class="price-name">Jugend &amp; Kinder</div><div class="price-note">bis Jhg. 2006</div></div></div>
+            <div class="price-amount display">30<sup>€</sup></div>
+          </div>
+          <div class="price price--wide price--pine" data-reveal>
+            <div>
+              <span class="chip">Kids im Training</span>
+              <div class="price-name" style="margin-top:14px">Nur der Mitgliedsbeitrag</div>
+              <div class="price-note">Kinder und Jugendliche, die das Training besuchen, zahlen nur den Mitgliedsbeitrag.</div>
+            </div>
+            <div class="price-amount display">5<sup>€</sup></div>
+          </div>
+        </div>
+        <div class="bank" data-reveal>
+          <div><span class="muted">Bankverbindung · RAIBA Steinach</span><br><b>AT02 3632 9000 0001 8366</b></div>
+          <div class="muted" style="max-width:24em">Bitte vor der ersten Spielstunde online überweisen. Der Ausschuss ist befugt, die Zahlungen zu kontrollieren.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Buchen -->
+    <div class="booking" id="buchen" data-reveal>
+      <div>
+        <span class="label">Online-Buchung</span>
+        <h2 class="h2 display">In drei Schritten auf den Platz.</h2>
+        <a class="btn btn--dark" href="http://steinach.tennisplatz.info" target="_blank" rel="noopener">
+          Zur Online-Buchung <span class="btn-ic"><svg class="icon"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+      <ol class="steps">
+        <li class="step"><b>Registrieren</b><p>Einmalig bei eTENNIS anmelden – die Anleitung gibt’s als PDF.</p></li>
+        <li class="step"><b>Überweisen</b><p>Saisonkarte vor der ersten Spielstunde online bezahlen.</p></li>
+        <li class="step"><b>Platz buchen</b><p>Freie Zeit wählen, eintragen – und los geht’s.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Training & Mannschaften ===================== -->
+<section class="section" id="training" style="padding-block:0;background:linear-gradient(var(--sand) 50%, var(--chalk) 50%)">
+  <div class="dark-block on-dark">
+    <div class="wrap section">
+      <div class="section-head">
+        <div data-reveal>
+          <span class="label">Training &amp; Meisterschaft</span>
+          <h2 class="h2 display">Gemeinsam<br><span class="hl">am Ball.</span></h2>
+        </div>
+        <p class="lead" data-reveal data-delay="1">Fünf Erwachsenen-Teams und unsere Kids spielen in der Meisterschaft des Tiroler Tennisverbands. Trainiert wird unter der Woche am Abend.</p>
+      </div>
+
+      <div class="train-grid">
+        <div data-reveal>
+          <div class="panel">
+            <div class="panel-title"><svg class="icon"><use href="#i-clock"/></svg> Trainingszeiten</div>
+            <div class="times">
+              <div class="time-row"><span class="day">Mo</span><span class="when">19–21 Uhr</span><span class="who">Herren Allgemeine 2</span></div>
+              <div class="time-row"><span class="day">Mo</span><span class="when">19–20 Uhr</span><span class="who">Damen Allgemeine</span></div>
+              <div class="time-row"><span class="day">Di</span><span class="when">18–20 Uhr</span><span class="who">Damen 35</span></div>
+              <div class="time-row"><span class="day">Mi</span><span class="when">19–21 Uhr</span><span class="who">Herren Allgemeine 1</span></div>
+              <div class="time-row"><span class="day">Do</span><span class="when">18–20 Uhr</span><span class="who">Herren 35</span></div>
+            </div>
+          </div>
+          <div class="kids-card">
+            <div class="big">5<sup>€</sup></div>
+            <div>
+              <b>Kindertraining</b>
+              <p>Kinder und Jugendliche im Training zahlen nur den Mitgliedsbeitrag. Infos gibt’s bei Sonja Rauch (Jugendwart).</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" data-reveal data-delay="1">
+          <div class="panel-title"><svg class="icon"><use href="#i-users"/></svg> Unsere Mannschaften</div>
+          <div class="teams">
+            <a class="team" href="https://www.tennistirol.at/liga/adults/289669" target="_blank" rel="noopener">
+              <div><div class="team-name display">Herren Allgemeine</div><span class="chip">BL2</span></div>
+              <span class="go"><svg class="icon"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="team" href="https://www.tennistirol.at/liga/adults/289646" target="_blank" rel="noopener">
+              <div><div class="team-name display">Damen Allgemeine</div><span class="chip">BL2</span></div>
+              <span class="go"><svg class="icon"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="team" href="https://www.tennistirol.at/liga/adults/289675" target="_blank" rel="noopener">
+              <div><div class="team-name display">Herren Allgemeine</div><span class="chip">BL3</span></div>
+              <span class="go"><svg class="icon"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="team" href="https://www.tennistirol.at/liga/seniors/289624" target="_blank" rel="noopener">
+              <div><div class="team-name display">Damen 35</div><span class="chip">LLB</span></div>
+              <span class="go"><svg class="icon"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="team" href="https://www.tennistirol.at/liga/seniors/289718" target="_blank" rel="noopener">
+              <div><div class="team-name display">Herren 35</div><span class="chip">BL2</span></div>
+              <span class="go"><svg class="icon"><use href="#i-arrow"/></svg></span>
+            </a>
+            <a class="team team--kids" href="https://www.tennistirol.at/liga/juniors/238445" target="_blank" rel="noopener">
+              <div><div class="team-name display">Unsere Kids</div><span class="chip">Jugend</span></div>
+              <span class="go"><svg class="icon"><use href="#i-arrow"/></svg></span>
+            </a>
+          </div>
+          <div class="teams-foot">
+            <span>Tabellen, Termine und Ergebnisse beim Tiroler Tennisverband</span>
+            <a class="link-arrow" href="https://www.tennistirol.at/" target="_blank" rel="noopener">tennistirol.at <svg class="icon"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel matches" data-reveal>
+        <div class="panel-title"><svg class="icon"><use href="#i-calendar"/></svg> Heimspiele Saison 2026</div>
+        <ul class="match-list">
+          <li class="match"><time datetime="2026-05-15">15.05.</time><span>Damen 35 LLB</span><span class="vs">Seefeld</span></li>
+          <li class="match"><time datetime="2026-05-16">16.05.</time><span>Herren 35 BL2</span><span class="vs">Götzens</span></li>
+          <li class="match"><time datetime="2026-05-17">17.05.</time><span>Herren AKL BL2</span><span class="vs">Kematen</span></li>
+          <li class="match"><time datetime="2026-05-23">23.05.</time><span>Herren 35 BL2</span><span class="vs">Thaur</span></li>
+          <li class="match"><time datetime="2026-05-24">24.05.</time><span>Herren AKL BL3</span><span class="vs">Matrei</span></li>
+          <li class="match"><time datetime="2026-05-29">29.05.</time><span>Damen 35 LLB</span><span class="vs">Wattens</span></li>
+          <li class="match"><time datetime="2026-05-30">30.05.</time><span>Damen AKL BL2</span><span class="vs">Wattens</span></li>
+          <li class="match"><time datetime="2026-05-31">31.05.</time><span>Herren BL3</span><span class="vs">Rum</span></li>
+          <li class="match"><time datetime="2026-06-14">14.06.</time><span>Herren AKL BL2</span><span class="vs">Hungerburg</span></li>
+          <li class="match"><time datetime="2026-06-20">20.06.</time><span>Damen AKL BL2</span><span class="vs">Zell am Ziller</span></li>
+          <li class="match"><time datetime="2026-06-21">21.06.</time><span>Herren AKL BL3</span><span class="vs">Schwaz</span></li>
+          <li class="match"><time datetime="2026-06-26">26.06.</time><span>Damen 35 LLB</span><span class="vs">Prutz</span></li>
+          <li class="match"><time datetime="2026-06-27">27.06.</time><span>Damen AKL BL2</span><span class="vs">Igls</span></li>
+          <li class="match"><time datetime="2026-06-27">27.06.</time><span>Herren 35 BL2</span><span class="vs">TI Innsbruck</span></li>
+          <li class="match"><time datetime="2026-06-28">28.06.</time><span>Herren AKL BL2</span><span class="vs">TI Innsbruck</span></li>
+          <li class="match"><time datetime="2026-07-05">05.07.</time><span>Herren AKL BL2</span><span class="vs">Götzens</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Tenniscafe ===================== -->
+<section class="section" id="tenniscafe">
+  <div class="wrap cafe">
+    <div class="cafe-media" data-reveal>
+      <img src="img/tenniscafe-terrasse.jpg" alt="Gäste auf der Terrasse des Tenniscafes, im Hintergrund die Berge" loading="lazy">
+      <div class="cafe-badge"><b>Pächter: Kamil Berdis</b><span>Eröffnet am 11. April 2026</span></div>
+    </div>
+    <div class="cafe-card" data-reveal data-delay="1">
+      <div>
+        <span class="label">Tenniscafe</span>
+        <h2 class="h2 display">Nach dem Match auf die Terrasse.</h2>
+      </div>
+      <dl class="hours">
+        <div class="closed"><dt>Montag</dt><dd>Ruhetag</dd></div>
+        <div><dt>Dienstag</dt><dd>12–22 Uhr</dd></div>
+        <div><dt>Mittwoch</dt><dd>12–22 Uhr</dd></div>
+        <div><dt>Donnerstag</dt><dd>12–22 Uhr</dd></div>
+        <div><dt>Freitag</dt><dd>12–23 Uhr</dd></div>
+        <div><dt>Samstag</dt><dd>12–23 Uhr</dd></div>
+        <div><dt>Sonntag</dt><dd>12–22 Uhr</dd></div>
+      </dl>
+      <div class="cafe-contact">
+        <span>Reservierung &amp; Infos</span>
+        <a href="tel:+43999373032">Tel. +43 999373032</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Galerie ===================== -->
+<section class="section" id="galerie" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head">
+      <div data-reveal>
+        <span class="label">Galerie</span>
+        <h2 class="h2 display">Momente<br>vom Platz.</h2>
+      </div>
+      <div class="gallery-ctrl" data-reveal data-delay="1">
+        <button class="round-btn" type="button" data-gal="prev" aria-label="Zurück"><svg class="icon"><use href="#i-left"/></svg></button>
+        <button class="round-btn round-btn--fill" type="button" data-gal="next" aria-label="Weiter"><svg class="icon"><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="gallery-wrap">
+    <div class="gallery" tabindex="0" aria-label="Fotoalben">
+      <a class="album" href="https://www.tc-steinach.at/Galerie/" target="_blank" rel="noopener"><img src="img/doppel-berge.jpg" alt="Doppel bei den Vereinsmeisterschaften vor Bergkulisse" loading="lazy" style="object-position:100% 50%"><div class="album-cap"><span class="chip">Turnier</span><b class="display">Vereinsmeisterschaften 2023</b></div></a>
+      <a class="album" href="https://www.tc-steinach.at/Galerie/" target="_blank" rel="noopener"><img src="img/kinderturnier-2022.jpg" alt="Gruppenfoto vom Kinderturnier 2022" loading="lazy"><div class="album-cap"><span class="chip">Kids</span><b class="display">Kinderturnier 2022</b></div></a>
+      <a class="album" href="https://www.tc-steinach.at/Galerie/" target="_blank" rel="noopener"><img src="img/jugend-vorhand.jpg" alt="Jugendspielerin bei der Vorhand" loading="lazy"><div class="album-cap"><span class="chip">Jugend</span><b class="display">U18-Meisterschaft</b></div></a>
+      <a class="album" href="https://www.tc-steinach.at/Galerie/" target="_blank" rel="noopener"><img src="img/tennisball-2023.jpg" alt="Plakat Tennisball 2023" loading="lazy" style="object-position:50% 20%"><div class="album-cap"><span class="chip">Fest</span><b class="display">Tennisball 2023</b></div></a>
+      <a class="album" href="https://www.tc-steinach.at/Galerie/" target="_blank" rel="noopener"><img src="img/damen-35.jpg" alt="Damen-35-Mannschaft auf dem Platz" loading="lazy"><div class="album-cap"><span class="chip">Mannschaft</span><b class="display">Damen 35+ Meisterschaft</b></div></a>
+      <a class="album" href="https://www.tc-steinach.at/Galerie/" target="_blank" rel="noopener"><img src="img/kids-schlag.jpg" alt="Kind beim Schlag auf dem Sandplatz" loading="lazy"><div class="album-cap"><span class="chip">Kids</span><b class="display">Kinderturnier 2021</b></div></a>
+      <a class="album" href="https://www.tc-steinach.at/Galerie/" target="_blank" rel="noopener"><img src="img/tenniswoche-2022.jpg" alt="Gruppenfoto der Tenniswoche 2022" loading="lazy"><div class="album-cap"><span class="chip">Camp</span><b class="display">ASKÖ Tenniswoche 2022</b></div></a>
+      <a class="album" href="https://www.tc-steinach.at/Galerie/" target="_blank" rel="noopener"><img src="img/plaetze-panorama.jpg" alt="Die Sandplätze mit Bergen im Hintergrund" loading="lazy"><div class="album-cap"><span class="chip">Anlage</span><b class="display">1. Mai – die neuen Plätze</b></div></a>
+    </div>
+    <div class="gallery-dots" aria-hidden="true"></div>
+  </div>
+</section>
+
+<!-- ===================== Verein ===================== -->
+<section class="section" id="verein" style="background:var(--sand)">
+  <div class="wrap">
+    <div class="section-head">
+      <div data-reveal>
+        <span class="label">Verein</span>
+        <h2 class="h2 display">Unser<br>Ausschuss.</h2>
+      </div>
+      <p class="lead" data-reveal data-delay="1">Ehrenamtlich für den Club im Einsatz – gewählt bei der Jahreshauptversammlung am 18.01.2025.</p>
+    </div>
+    <div class="board">
+      <div class="role role--lead" data-reveal>
+        <div>
+          <div class="role-title">Obfrau</div>
+          <div class="role-names display" style="margin-top:14px">Renate<br>Clara</div>
+        </div>
+        <div>
+          <div class="avatars" aria-hidden="true"><span>RC</span><span>JJ</span><span>MH</span></div>
+          <p style="margin-top:14px">Fragen zum Verein, zur Mitgliedschaft oder zu Veranstaltungen? Melde dich gerne direkt bei uns.</p>
+        </div>
+      </div>
+      <div class="role" data-reveal data-delay="1"><div class="role-title">Obmann-Stellvertreter</div><div class="role-names">Julian Jäger</div></div>
+      <div class="role" data-reveal data-delay="2"><div class="role-title">Schriftführer</div><div class="role-names">Michael Haslinger</div></div>
+      <div class="role" data-reveal data-delay="1"><div class="role-title">Kassier</div><div class="role-names">Matthias Peer</div></div>
+      <div class="role" data-reveal data-delay="2"><div class="role-title">Kassier-Stellvertreter</div><div class="role-names">Stefan Peer</div></div>
+      <div class="role" data-reveal><div class="role-title">Sportwart</div><div class="role-names"><span>Hannes Penz</span><span>Calvin Ang</span></div></div>
+      <div class="role" data-reveal data-delay="1"><div class="role-title">Jugendwart</div><div class="role-names">Sonja Rauch</div></div>
+      <div class="role" data-reveal data-delay="2"><div class="role-title">Kassaprüfer</div><div class="role-names"><span>Luzi Plank</span><span>Walter Dorrek</span></div></div>
+      <div class="role" data-reveal data-delay="3"><div class="role-title">Beirat</div><div class="role-names"><span>Anton Larcher</span><span>Tobias Volderauer</span><span>Lukas Villgrater</span></div></div>
+      <div class="role" data-reveal><div class="role-title">Schiedsgericht</div><div class="role-names"><span>Hubert Rauch</span><span>Martina Spinn</span><span>Paul Hilber</span></div></div>
+      <a class="role role--cta" href="#kontakt" data-reveal data-delay="1">
+        <div class="role-title">Lust mitzuspielen?</div>
+        <div class="role-cta-row">
+          <div class="role-names display">Werde Teil vom Club.</div>
+          <span class="go"><svg class="icon"><use href="#i-arrow"/></svg></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== Kontakt ===================== -->
+<section class="section" id="kontakt">
+  <div class="wrap contact">
+    <div class="place" data-reveal>
+      <img src="img/anlage-luftbild.jpg" alt="Luftaufnahme der Tennisanlage mit vier Sandplätzen, Clubhaus und Fluss" loading="lazy">
+      <div>
+        <span class="label on-dark">Unsere Anlage</span>
+        <h2 class="h2 display">Komm vorbei.</h2>
+      </div>
+      <div class="place-foot">
+        <address><b>TC RAIBA Steinach</b><br>Kranebitten 199a<br>6150 Steinach am Brenner</address>
+        <a class="btn btn--ball" href="https://www.openstreetmap.org/search?query=Kranebitten%20199a%2C%206150%20Steinach%20am%20Brenner" target="_blank" rel="noopener">
+          Route planen <span class="btn-ic"><svg class="icon"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-side">
+      <div class="info-list" data-reveal data-delay="1">
+        <div class="info"><span class="ic"><svg class="icon"><use href="#i-mail"/></svg></span><div><small>Postadresse</small>Renate Clara<br>Riedweg 1a, Top 4<br>6401 Inzing</div></div>
+        <div class="info"><span class="ic"><svg class="icon"><use href="#i-phone"/></svg></span><div><small>Telefon</small><a href="tel:+436642828010">+43 664 2828010</a></div></div>
+        <div class="info"><span class="ic"><svg class="icon"><use href="#i-mail"/></svg></span><div><small>E-Mail</small><a href="mailto:renate.clara@gmx.at">renate.clara@gmx.at</a></div></div>
+        <div class="info"><span class="ic"><svg class="icon"><use href="#i-bank"/></svg></span><div><small>Bankverbindung</small>IBAN AT02 3632 9000 0001 8366</div></div>
+      </div>
+
+      <form class="form" id="kontaktformular" data-reveal data-delay="2" novalidate>
+        <h3 class="display">Schreib uns.</h3>
+        <div class="form-row">
+          <div class="field"><label for="f-name">Name *</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-mail">E-Mail *</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="field"><label for="f-msg">Nachricht *</label><textarea id="f-msg" name="nachricht" required></textarea></div>
+        <button class="btn btn--ball" type="submit">Absenden <span class="btn-ic"><svg class="icon"><use href="#i-arrow"/></svg></span></button>
+        <p class="form-note">Öffnet dein E-Mail-Programm mit der fertigen Nachricht.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== Fußzeile ===================== -->
+<footer class="site-footer on-dark">
+  <div class="wrap">
+    <div class="footer-top">
+      <h2 class="h2 display">Bis bald<br><span class="hl">am Platz.</span></h2>
+      <a class="btn btn--ball" href="http://steinach.tennisplatz.info" target="_blank" rel="noopener">
+        Platz online buchen <span class="btn-ic"><svg class="icon"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <a class="brand" href="#start" aria-label="TC RAIBA Steinach – nach oben">
+          <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+          <span class="brand-word"><small>TC RAIBA</small><b>STEINACH</b></span>
+        </a>
+        <p>Tennis für alle Generationen – seit 1974 in Steinach am Brenner.</p>
+      </div>
+      <div>
+        <h4>Club</h4>
+        <ul>
+          <li><a href="#aktuelles">Aktuelles</a></li>
+          <li><a href="#training">Training &amp; Mannschaften</a></li>
+          <li><a href="#verein">Verein</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Service</h4>
+        <ul>
+          <li><a href="http://steinach.tennisplatz.info" target="_blank" rel="noopener">Online-Buchung</a></li>
+          <li><a href="#preise">Preise &amp; Saisonkarten</a></li>
+          <li><a href="#downloads">Downloads</a></li>
+          <li><a href="#tenniscafe">Tenniscafe</a></li>
+        </ul>
+      </div>
+      <div class="partners">
+        <h4>Partner</h4>
+        <div class="partner"><svg class="icon" style="width:22px;height:22px;color:var(--ball)"><use href="#i-bank"/></svg><span><small>Namensgeber</small>Raiffeisenbank Wipptal – Stubaital Mitte</span></div>
+        <a class="partner" href="https://www.tennistirol.at/" target="_blank" rel="noopener"><svg class="icon" style="width:22px;height:22px;color:var(--ball)"><use href="#i-ball"/></svg><span><small>Mitglied im</small>Tiroler Tennisverband</span></a>
+      </div>
+    </div>
+  </div>
+  <div style="position:relative">
+    <svg class="ridge" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 260V170l120-60 90 50 150-120 110 80 80-40 170 130 140-90 120 60 160-140 130 90 170 70v60Z"/></svg>
+    <span class="giant display" aria-hidden="true">Steinach</span>
+  </div>
+  <div class="footer-bottom">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px">
+      <span>© <span data-year>2026</span> TC RAIBA Steinach</span>
+      <nav aria-label="Rechtliches">
+        <a href="https://www.tc-steinach.at/gallery/Impressum.pdf" target="_blank" rel="noopener">Impressum</a>
+        <a href="https://www.tc-steinach.at/gallery/einverst%C3%A4ndniserkl%C3%A4rung%20zum%20datenschutz%20tc%20steinach.pdf" target="_blank" rel="noopener">Datenschutz</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

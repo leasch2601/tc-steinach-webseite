@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logo &amp; Farben – TC RAIBA Steinach</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    body { background: var(--chalk); }
+    .sheet { width: min(1100px, 100% - 32px); margin: 0 auto; padding: 56px 0 80px; }
+    .sheet h1 { font-size: clamp(2.6rem, 7vw, 5rem); margin: 18px 0 12px; }
+    .sheet h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 56px 0 16px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .tile { border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 18px; border: 1px solid var(--line); background: #fff; }
+    .tile.dark { background: var(--pine); border-color: transparent; color: #fff; }
+    .tile.ball { background: var(--ball); border-color: transparent; }
+    .tile img { width: 100%; height: 150px; object-fit: contain; }
+    .tile .meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; }
+    .tile a { font-weight: 700; }
+    .swatches { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+    .sw { border-radius: 18px; overflow: hidden; border: 1px solid var(--line); background: #fff; }
+    .sw div { height: 110px; }
+    .sw p { padding: 12px 14px; font-size: 14px; line-height: 1.4; }
+    .sw b { display: block; }
+    .type { border-radius: 22px; background: #fff; border: 1px solid var(--line); padding: 28px; display: grid; gap: 14px; }
+    .type .big { font-size: clamp(3rem, 8vw, 6rem); }
+    .note { color: var(--muted); max-width: 40em; }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .swatches { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <a class="link-arrow" href="../index.html">← Zur Webseite</a>
+    <div style="margin-top:28px"><span class="label">Erscheinungsbild</span></div>
+    <h1 class="display">Logo &amp; Farben</h1>
+    <p class="lead">Ein Tennisball, dessen Naht ein „S“ für Steinach bildet – dazu die kräftige, kursive Wortmarke. Sportlich, gut lesbar und auch ganz klein noch erkennbar.</p>
+
+    <h2 class="display">Logo</h2>
+    <div class="grid">
+      <div class="tile"><img src="tc-steinach-logo.svg" alt="Logo quer, dunkle Schrift"><div class="meta"><span>Quer · für helle Flächen</span><a href="tc-steinach-logo.svg" download>SVG</a></div></div>
+      <div class="tile dark"><img src="tc-steinach-logo-hell.svg" alt="Logo quer, helle Schrift"><div class="meta"><span>Quer · für dunkle Flächen</span><a href="tc-steinach-logo-hell.svg" download style="color:var(--ball)">SVG</a></div></div>
+      <div class="tile"><img src="tc-steinach-logo-hochformat.svg" alt="Logo hochkant, dunkle Schrift" style="height:220px"><div class="meta"><span>Hochkant · Plakat, Dress, Social Media</span><a href="tc-steinach-logo-hochformat.svg" download>SVG</a></div></div>
+      <div class="tile dark"><img src="tc-steinach-logo-hochformat-hell.svg" alt="Logo hochkant, helle Schrift" style="height:220px"><div class="meta"><span>Hochkant · dunkel</span><a href="tc-steinach-logo-hochformat-hell.svg" download style="color:var(--ball)">SVG</a></div></div>
+      <div class="tile ball"><img src="tc-steinach-zeichen.svg" alt="Nur das Zeichen" style="height:150px;filter:drop-shadow(0 0 0 #000)"><div class="meta"><span>Nur das Zeichen · Profilbild, App-Symbol</span><a href="tc-steinach-zeichen.svg" download>SVG</a></div></div>
+      <div class="tile">
+        <div style="display:flex;align-items:center;gap:18px;height:150px">
+          <img src="favicon.svg" alt="" style="width:64px;height:64px">
+          <img src="favicon.svg" alt="" style="width:32px;height:32px">
+          <img src="favicon.svg" alt="" style="width:16px;height:16px">
+        </div>
+        <div class="meta"><span>Kleinste Größen · Browser-Tab (etwas dickere Naht)</span><a href="favicon.svg" download>SVG</a></div>
+      </div>
+    </div>
+
+    <h2 class="display">Farben</h2>
+    <div class="swatches">
+      <div class="sw"><div style="background:#0b241c"></div><p><b>Kiefer</b>#0B241C<br>Text, dunkle Flächen</p></div>
+      <div class="sw"><div style="background:#d6f450"></div><p><b>Ball</b>#D6F450<br>Akzent, Knöpfe</p></div>
+      <div class="sw"><div style="background:#d4643a"></div><p><b>Sandplatz</b>#D4643A<br>Kleine Hinweise</p></div>
+      <div class="sw"><div style="background:#ebe7dc"></div><p><b>Sand</b>#EBE7DC<br>Ruhige Flächen</p></div>
+      <div class="sw"><div style="background:#f7f6f1"></div><p><b>Kreide</b>#F7F6F1<br>Hintergrund</p></div>
+    </div>
+
+    <h2 class="display">Schrift</h2>
+    <div class="type">
+      <div class="big display">Spiel. Satz. Steinach.</div>
+      <p style="font-size:15px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)">Überschriften: Archivo · extrafett · kursiv · schmal</p>
+      <p style="font-size:20px">Fließtext: Archivo Regular – gut lesbar in jeder Größe. Äöü ß 0123456789 €</p>
+      <p class="note">Archivo ist frei verwendbar (SIL Open Font License). Die Schrift liegt direkt auf der Webseite und wird nicht von Google-Servern geladen – das ist datenschutzfreundlich.</p>
+    </div>
+  </div>
+</body>
+</html>
