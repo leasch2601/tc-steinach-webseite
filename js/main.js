@@ -31,8 +31,8 @@
     var W = pr.width, H = pr.height;
     if (!W || !H) return;
     var top0 = pr.top + window.scrollY;                              // Fotokante, ganz oben gescrollt
-    var tipMin = nr.bottom - top0 + (small.matches ? 14 : 22);      // Hand frei unter der Kopfzeile
-    var feetMax = small.matches ? H * 0.86 : H - Math.max(28, H * 0.05);
+    var tipMin = nr.bottom - top0 + (small.matches ? 28 : 22);      // Hand frei unter der Kopfzeile
+    var feetMax = small.matches ? H * 0.80 : H - Math.max(28, H * 0.05);   // Handy: Luft unter den Füßen
     // so groß, dass das Foto füllt – aber nur so groß, dass Hand und Füße ins Bild passen
     var s = Math.min(Math.max(W / IMG_W, H / IMG_H), (feetMax - tipMin) / (FEET_Y - TIP_Y));
     var imgW = IMG_W * s;
@@ -47,6 +47,7 @@
     photo.style.setProperty('--fade-l', left > 0.5 ? '160px' : '0px');
     photo.style.setProperty('--fade-r', left + imgW < W - 0.5 ? '160px' : '0px');
     photo.style.setProperty('--fade-t', top > 0.5 ? '48px' : '0px');
+    photo.style.setProperty('--fade-b', top + IMG_H * s < H - 0.5 ? '48px' : '0px');
   }
   placeHero();
   window.addEventListener('resize', placeHero);
