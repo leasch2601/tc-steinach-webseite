@@ -3,8 +3,9 @@
 Neuer Entwurf für [tc-steinach.at](https://www.tc-steinach.at/): sportlich, frisch,
 für alle Altersklassen. Reines HTML/CSS/JS – keine Programme nötig.
 
-Farben: Nachtblau `#0E1C3F`, Sandplatz-Orange `#F26B2D`, Court-Blau `#2C5BE0`,
-Sand `#EFE8DF`, Kreide `#F8F6F2`.
+Farben „Sommerhimmel“: Himmelblau `#8CC8EC`, Himmel hell `#E3F1FA`, Abendblau `#1F3B50`,
+Tinte `#1C2A36`, Sand `#F3EDE4`, Kreide `#FBF9F5` – dazu Sandplatz `#E2703F` aus dem
+Hero-Foto, nur sparsam für Logo und wichtige Knöpfe.
 
 ## Anschauen
 
@@ -28,7 +29,7 @@ Alle Fakten (Preise, Trainingszeiten, Mannschaften, Heimspiele 2026, Ausschuss,
 Öffnungszeiten, Kontakt, Downloads) stammen von der alten Seite (Stand 04.12.2026).
 Die PDFs werden weiterhin direkt von tc-steinach.at verlinkt.
 
-Neu formuliert (Vorschläge): Slogan „Spiel. Satz. Steinach.“, der Text bei „Wer wir
+Neu formuliert (Vorschläge): Überschrift „Tennis mitten im Wipptal.“, der Text bei „Wer wir
 sind“, die Kurztexte auf den Karten und die drei Buchungsschritte.
 
 ## Offene Punkte
