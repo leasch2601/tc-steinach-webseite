@@ -4,7 +4,7 @@ Neuer Entwurf für [tc-steinach.at](https://www.tc-steinach.at/): sportlich, fri
 für alle Altersklassen. Reines HTML/CSS/JS – keine Programme nötig.
 
 Farben „Sommerhimmel“: Himmelblau `#8CC8EC`, Himmel hell `#E3F1FA`, Abendblau `#1F3B50`,
-Tinte `#1C2A36`, Sand `#F3EDE4`, Kreide `#FBF9F5` – dazu Sandplatz `#E2703F` aus dem
+Tinte `#1C2A36`, Sand `#F3EDE4`, Kreide `#FBF9F5` – dazu Red Court `#E2703F` aus dem
 Hero-Foto, nur sparsam für Logo und wichtige Knöpfe.
 
 ## Anschauen
@@ -34,7 +34,6 @@ sind“, die Kurztexte auf den Karten und die drei Buchungsschritte.
 
 ## Offene Punkte
 
-- **4 Sandplätze** – aus dem Luftbild gezählt, bitte bestätigen.
 - **Telefon Tenniscafe** „+43 999373032“ wirkt unvollständig (so auf der alten Seite).
 - **Ligen**: Auf der alten Seite standen Zahlen hinter den Ligen (z. B. „BL2 3“)
   und Ränge ohne klare Zuordnung – hier weggelassen.
