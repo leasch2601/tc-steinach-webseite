@@ -77,3 +77,10 @@ swiftc -O werkzeuge/altlogo-kreis.swift -o /tmp/altlogo-kreis
 Die Zahlen am Ende: Bildgröße in Pixeln, Kreismitte (x, y) und Radius im Originalbild.
 Das Original ist nur 378 × 435 Pixel groß – für Druck oder Banner besser die Originaldatei
 des Logos beim Verein anfragen.
+
+## Vorschau auf GitHub Pages
+
+Zum Anschauen am Handy liegt der Entwurf auf GitHub Pages. Damit er nicht in Google
+auftaucht und nicht mit der echten Vereinsseite verwechselt wird, steht in `index.html` und
+`logo/index.html` `<meta name="robots" content="noindex, nofollow">`. **Vor dem echten
+Start wieder entfernen.**
