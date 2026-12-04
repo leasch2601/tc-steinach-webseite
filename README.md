@@ -3,6 +3,9 @@
 Neuer Entwurf für [tc-steinach.at](https://www.tc-steinach.at/): sportlich, frisch,
 für alle Altersklassen. Reines HTML/CSS/JS – keine Programme nötig.
 
+Farben: Nachtblau `#0E1C3F`, Sandplatz-Orange `#F26B2D`, Court-Blau `#2C5BE0`,
+Sand `#EFE8DF`, Kreide `#F8F6F2`.
+
 ## Anschauen
 
 `index.html` im Browser öffnen (Doppelklick). Logo, Farben und Schrift:
@@ -15,7 +18,7 @@ für alle Altersklassen. Reines HTML/CSS/JS – keine Programme nötig.
 | `index.html`    | Die ganze Seite (Start, Aktuelles, Preise, Training, Tenniscafe, Galerie, Verein, Kontakt) |
 | `css/style.css` | Gestaltung – Farben stehen ganz oben unter `:root` |
 | `js/main.js`    | Menü fürs Handy, Einblenden beim Scrollen, Galerie-Pfeile, Kontaktformular |
-| `img/`          | Fotos aus der Galerie der alten Seite, verkleinert |
+| `img/`          | Fotos aus der Galerie der alten Seite, verkleinert – außer dem Aufschlag-Foto im Hero (`aufschlag-sandplatz.jpg`), das Lea mitgebracht hat |
 | `logo/`         | Neues Logo als SVG (quer, hochkant, hell/dunkel, nur Zeichen) + Favicon |
 | `fonts/`        | Schrift Archivo (SIL Open Font License), lokal statt von Google geladen |
 
@@ -42,3 +45,5 @@ sind“, die Kurztexte auf den Karten und die drei Buchungsschritte.
 - **Social Media**: Die alten Facebook/Twitter-Symbole führten nur auf facebook.com
   bzw. twitter.com – weggelassen. Gibt es einen Vereins-Account?
 - **Galerie**: Die Karten verlinken vorerst auf die alte Galerie.
+- **Hero-Foto**: Vor der Veröffentlichung klären, ob der Club das Aufschlag-Foto
+  verwenden darf (Bildrechte, ggf. Fotograf:in nennen).

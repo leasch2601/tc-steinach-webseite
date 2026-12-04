@@ -13,8 +13,8 @@
     .sheet h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 56px 0 16px; }
     .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
     .tile { border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 18px; border: 1px solid var(--line); background: #fff; }
-    .tile.dark { background: var(--pine); border-color: transparent; color: #fff; }
-    .tile.ball { background: var(--ball); border-color: transparent; }
+    .tile.dark { background: var(--navy); border-color: transparent; color: #fff; }
+    .tile.blue { background: var(--blue); border-color: transparent; color: #fff; }
     .tile img { width: 100%; height: 150px; object-fit: contain; }
     .tile .meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; }
     .tile a { font-weight: 700; }
@@ -39,10 +39,10 @@
     <h2 class="display">Logo</h2>
     <div class="grid">
       <div class="tile"><img src="tc-steinach-logo.svg" alt="Logo quer, dunkle Schrift"><div class="meta"><span>Quer · für helle Flächen</span><a href="tc-steinach-logo.svg" download>SVG</a></div></div>
-      <div class="tile dark"><img src="tc-steinach-logo-hell.svg" alt="Logo quer, helle Schrift"><div class="meta"><span>Quer · für dunkle Flächen</span><a href="tc-steinach-logo-hell.svg" download style="color:var(--ball)">SVG</a></div></div>
+      <div class="tile dark"><img src="tc-steinach-logo-hell.svg" alt="Logo quer, helle Schrift"><div class="meta"><span>Quer · für dunkle Flächen</span><a href="tc-steinach-logo-hell.svg" download style="color:var(--orange)">SVG</a></div></div>
       <div class="tile"><img src="tc-steinach-logo-hochformat.svg" alt="Logo hochkant, dunkle Schrift" style="height:220px"><div class="meta"><span>Hochkant · Plakat, Dress, Social Media</span><a href="tc-steinach-logo-hochformat.svg" download>SVG</a></div></div>
-      <div class="tile dark"><img src="tc-steinach-logo-hochformat-hell.svg" alt="Logo hochkant, helle Schrift" style="height:220px"><div class="meta"><span>Hochkant · dunkel</span><a href="tc-steinach-logo-hochformat-hell.svg" download style="color:var(--ball)">SVG</a></div></div>
-      <div class="tile ball"><img src="tc-steinach-zeichen.svg" alt="Nur das Zeichen" style="height:150px;filter:drop-shadow(0 0 0 #000)"><div class="meta"><span>Nur das Zeichen · Profilbild, App-Symbol</span><a href="tc-steinach-zeichen.svg" download>SVG</a></div></div>
+      <div class="tile dark"><img src="tc-steinach-logo-hochformat-hell.svg" alt="Logo hochkant, helle Schrift" style="height:220px"><div class="meta"><span>Hochkant · dunkel</span><a href="tc-steinach-logo-hochformat-hell.svg" download style="color:var(--orange)">SVG</a></div></div>
+      <div class="tile blue"><img src="tc-steinach-zeichen.svg" alt="Nur das Zeichen" style="height:150px"><div class="meta"><span>Nur das Zeichen · Profilbild, App-Symbol</span><a href="tc-steinach-zeichen.svg" download style="color:#fff">SVG</a></div></div>
       <div class="tile">
         <div style="display:flex;align-items:center;gap:18px;height:150px">
           <img src="favicon.svg" alt="" style="width:64px;height:64px">
@@ -55,11 +55,11 @@
 
     <h2 class="display">Farben</h2>
     <div class="swatches">
-      <div class="sw"><div style="background:#0b241c"></div><p><b>Kiefer</b>#0B241C<br>Text, dunkle Flächen</p></div>
-      <div class="sw"><div style="background:#d6f450"></div><p><b>Ball</b>#D6F450<br>Akzent, Knöpfe</p></div>
-      <div class="sw"><div style="background:#d4643a"></div><p><b>Sandplatz</b>#D4643A<br>Kleine Hinweise</p></div>
-      <div class="sw"><div style="background:#ebe7dc"></div><p><b>Sand</b>#EBE7DC<br>Ruhige Flächen</p></div>
-      <div class="sw"><div style="background:#f7f6f1"></div><p><b>Kreide</b>#F7F6F1<br>Hintergrund</p></div>
+      <div class="sw"><div style="background:#0e1c3f"></div><p><b>Nachtblau</b>#0E1C3F<br>Text, dunkle Flächen</p></div>
+      <div class="sw"><div style="background:#f26b2d"></div><p><b>Sandplatz-Orange</b>#F26B2D<br>Akzent, Knöpfe, Logo</p></div>
+      <div class="sw"><div style="background:#2c5be0"></div><p><b>Court-Blau</b>#2C5BE0<br>Zweiter Akzent</p></div>
+      <div class="sw"><div style="background:#efe8df"></div><p><b>Sand</b>#EFE8DF<br>Ruhige Flächen</p></div>
+      <div class="sw"><div style="background:#f8f6f2"></div><p><b>Kreide</b>#F8F6F2<br>Hintergrund</p></div>
     </div>
 
     <h2 class="display">Schrift</h2>

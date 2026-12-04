@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512">
   <title>TC RAIBA Steinach – Zeichen</title>
   <defs><clipPath id="b"><circle cx="60" cy="60" r="54"/></clipPath></defs>
-  <circle cx="60" cy="60" r="54" fill="#d6f450"/>
-  <path clip-path="url(#b)" d="M100 14 C 64 6, 30 28, 50 54 S 58 104, 16 104" fill="none" stroke="#0b241c" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="60" cy="60" r="54" fill="#f26b2d"/>
+  <path clip-path="url(#b)" d="M100 14 C 64 6, 30 28, 50 54 S 58 104, 16 104" fill="none" stroke="#0e1c3f" stroke-width="9" stroke-linecap="round"/>
 </svg>
