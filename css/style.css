@@ -384,6 +384,7 @@ body.menu-open { overflow: hidden; }
 }
 .step b { font-size: 17px; }
 .step p { font-size: 14.5px; line-height: 1.45; color: rgb(var(--ink-rgb) / .78); }
+.step p a { color: var(--ink); font-weight: 700; text-underline-offset: 3px; }
 
 /* ---------- Training & Mannschaften (dunkel) ---------- */
 .dark-block { margin: 0 12px; border-radius: var(--r-xl); background: var(--dark); color: #fff; overflow: hidden; position: relative; isolation: isolate; }
@@ -438,47 +439,6 @@ body.menu-open { overflow: hidden; }
 .hours .closed dd { color: var(--accent); font-weight: 700; }
 .cafe-contact { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 15px; color: var(--muted); }
 .cafe-contact a { color: var(--ink); font-weight: 700; text-decoration: none; }
-
-/* ---------- Galerie ---------- */
-.gallery-wrap { position: relative; }
-.gallery {
-  display: grid; grid-auto-flow: column; grid-auto-columns: clamp(250px, 27vw, 340px);
-  gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory;
-  padding: 4px var(--gutter) 18px;
-  padding-inline: max(var(--gutter), calc((100% - 1240px) / 2));
-  scroll-padding-inline: max(var(--gutter), calc((100% - 1240px) / 2));
-  scrollbar-width: none;
-}
-.gallery::-webkit-scrollbar { display: none; }
-.album {
-  position: relative; isolation: isolate; overflow: hidden;
-  aspect-ratio: 4 / 5; border-radius: var(--r-lg);
-  scroll-snap-align: start;
-  display: flex; flex-direction: column; justify-content: flex-end; padding: 10px;
-  color: #fff; text-decoration: none; background: var(--dark-2);
-}
-.album img { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease); }
-.album:hover img { transform: scale(1.05); }
-.album-cap {
-  border-radius: 14px; padding: 12px 14px;
-  background: rgb(var(--dark-rgb) / .5); border: 1px solid rgba(255, 255, 255, .18);
-  -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
-}
-.album-cap b { display: block; margin-top: 8px; font-size: 1.15rem; }
-.gallery-ctrl { display: flex; gap: 8px; }
-.round-btn {
-  width: 50px; height: 50px; border-radius: 50%; border: 0; cursor: pointer;
-  display: grid; place-items: center;
-  background: transparent; box-shadow: inset 0 0 0 1.5px rgb(var(--ink-rgb) / .25); color: var(--ink);
-  transition: background-color .2s, color .2s;
-}
-.round-btn:hover { background: var(--second-soft); }
-.round-btn--fill { background: var(--ink); color: #fff; box-shadow: none; }
-.round-btn--fill:hover { background: var(--ink); }
-.round-btn .icon { width: 20px; height: 20px; }
-.gallery-dots { display: flex; justify-content: center; gap: 6px; margin-top: 8px; }
-.gallery-dots span { width: 6px; height: 6px; border-radius: 99px; background: rgb(var(--ink-rgb) / .25); transition: width .3s, background-color .3s; }
-.gallery-dots span.on { width: 22px; background: var(--ink); }
 
 /* ---------- Verein ---------- */
 .board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }

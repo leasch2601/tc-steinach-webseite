@@ -16,9 +16,9 @@ Hero-Foto, nur sparsam für Logo und wichtige Knöpfe.
 
 | Ordner / Datei  | Inhalt |
 |-----------------|--------|
-| `index.html`    | Die ganze Seite (Start, Aktuelles, Preise, Training, Tenniscafe, Galerie, Verein, Kontakt) |
+| `index.html`    | Die ganze Seite (Start, Aktuelles, Preise, Training, Tenniscafe, Verein, Kontakt) |
 | `css/style.css` | Gestaltung – Farben stehen ganz oben unter `:root` |
-| `js/main.js`    | Menü fürs Handy, Hero-Foto ausrichten, Einblenden beim Scrollen, Galerie-Pfeile, Kontaktformular |
+| `js/main.js`    | Menü fürs Handy, Hero-Foto ausrichten, Einblenden beim Scrollen, Kontaktformular |
 | `img/`          | Fotos aus der Galerie der alten Seite, verkleinert – außer dem Aufschlag-Foto im Hero (`aufschlag-sandplatz.jpg`), das Lea mitgebracht hat. Wird das Hero-Foto getauscht, müssen die Maße (Hand, Füße, rechte Kante des Spielers) oben in `js/main.js` angepasst werden |
 | `logo/`         | Neues Logo als SVG (quer, hochkant, hell/dunkel, nur Zeichen) + Favicon |
 | `werkzeuge/`    | `platzfarbe.swift`: gleicht die Platzfarbe neuer Fotos an das Button-Orange an (siehe unten) |
@@ -50,7 +50,6 @@ sind“, die Kurztexte auf den Karten und die drei Buchungsschritte.
   Impressum ist ein PDF.
 - **Social Media**: Die alten Facebook/Twitter-Symbole führten nur auf facebook.com
   bzw. twitter.com – weggelassen. Gibt es einen Vereins-Account?
-- **Galerie**: Die Karten verlinken vorerst auf die alte Galerie.
 - **Hero-Foto**: Vor der Veröffentlichung klären, ob der Club das Aufschlag-Foto
   verwenden darf (Bildrechte, ggf. Fotograf:in nennen).
 

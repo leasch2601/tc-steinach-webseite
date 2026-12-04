@@ -1,4 +1,4 @@
-/* TC RAIBA Steinach – kleine Helfer: Menü, Kopfzeile, Einblenden, Galerie, Formular */
+/* TC RAIBA Steinach – kleine Helfer: Menü, Kopfzeile, Hero-Foto, Einblenden, Formular */
 (function () {
   'use strict';
 
@@ -99,28 +99,6 @@
     revealEls.forEach(function (el) { io.observe(el); });
   } else {
     revealEls.forEach(function (el) { el.classList.add('is-in'); });
-  }
-
-  /* Galerie: Pfeile und Punkte */
-  var gal = document.querySelector('.gallery');
-  var dotsBox = document.querySelector('.gallery-dots');
-  if (gal) {
-    var cards = gal.querySelectorAll('.album');
-    var step = function () { return cards[0].getBoundingClientRect().width + 14; };
-    document.querySelectorAll('[data-gal]').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var dir = btn.getAttribute('data-gal') === 'next' ? 1 : -1;
-        gal.scrollBy({ left: dir * step(), behavior: 'smooth' });
-      });
-    });
-    cards.forEach(function () { dotsBox.appendChild(document.createElement('span')); });
-    var dots = dotsBox.children;
-    var updateDots = function () {
-      var i = Math.round(gal.scrollLeft / step());
-      for (var k = 0; k < dots.length; k++) dots[k].classList.toggle('on', k === i);
-    };
-    gal.addEventListener('scroll', function () { window.requestAnimationFrame(updateDots); }, { passive: true });
-    updateDots();
   }
 
   /* Kontaktformular: öffnet das Mailprogramm mit fertiger Nachricht */
