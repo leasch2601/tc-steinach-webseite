@@ -39,16 +39,12 @@
     links.forEach(function (a) { byId[a.getAttribute('href').slice(1)] = a; });
     var spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
-        if (en.isIntersecting && byId[en.target.id]) {
-          links.forEach(function (a) { a.classList.remove('is-active'); });
-          byId[en.target.id].classList.add('is-active');
-        }
+        if (!en.isIntersecting) return;
+        links.forEach(function (a) { a.classList.remove('is-active'); });
+        if (byId[en.target.id]) byId[en.target.id].classList.add('is-active');
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
-    Object.keys(byId).forEach(function (id) {
-      var el = document.getElementById(id);
-      if (el) spy.observe(el);
-    });
+    document.querySelectorAll('main > section[id]').forEach(function (el) { spy.observe(el); });
   }
 
   /* Elemente beim Scrollen sanft einblenden */
