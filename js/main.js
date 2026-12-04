@@ -13,6 +13,44 @@
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
 
+  /* Hero-Foto: Der Spieler soll innerhalb der Kopfzeilen-Breite stehen (rechte Kante
+     wie die Kopfzeile) und seine Hand darf nicht unter der Kopfzeile verschwinden.
+     Maße im Originalfoto (1672 × 941 Pixel). */
+  var photo = document.querySelector('.hero-bg');
+  var navBox = document.querySelector('.nav');
+  var IMG_W = 1672, IMG_H = 941;
+  var PLAYER_RIGHT = 1355;      // rechte Kante des Spielers
+  var TIP_Y = 40, FEET_Y = 805; // Fingerspitzen und Schuhsohlen
+  var small = window.matchMedia('(max-width: 720px)');
+
+  function px(v) { return v.toFixed(1) + 'px'; }
+  function placeHero() {
+    if (!photo || !navBox) return;
+    var pr = photo.parentNode.getBoundingClientRect();   // Rahmen .hero-media
+    var nr = navBox.getBoundingClientRect();
+    var W = pr.width, H = pr.height;
+    if (!W || !H) return;
+    var top0 = pr.top + window.scrollY;                              // Fotokante, ganz oben gescrollt
+    var tipMin = nr.bottom - top0 + (small.matches ? 14 : 22);      // Hand frei unter der Kopfzeile
+    var feetMax = small.matches ? H * 0.86 : H - Math.max(28, H * 0.05);
+    // so groß, dass das Foto füllt – aber nur so groß, dass Hand und Füße ins Bild passen
+    var s = Math.min(Math.max(W / IMG_W, H / IMG_H), (feetMax - tipMin) / (FEET_Y - TIP_Y));
+    var imgW = IMG_W * s;
+    var top = Math.max(tipMin - TIP_Y * s, Math.min(0, feetMax - FEET_Y * s));
+    var right = small.matches ? W * 0.74 : nr.right - pr.left - 6;  // rechte Kante des Spielers
+    var left = right - PLAYER_RIGHT * s;
+    photo.style.left = px(left);
+    photo.style.top = px(top);
+    photo.style.width = px(imgW);
+    photo.style.height = px(IMG_H * s);
+    // Kanten, die im Bild liegen, weich ausblenden
+    photo.style.setProperty('--fade-l', left > 0.5 ? '160px' : '0px');
+    photo.style.setProperty('--fade-r', left + imgW < W - 0.5 ? '160px' : '0px');
+    photo.style.setProperty('--fade-t', top > 0.5 ? '48px' : '0px');
+  }
+  placeHero();
+  window.addEventListener('resize', placeHero);
+
   /* Mobiles Menü */
   function setMenu(open) {
     menu.classList.toggle('is-open', open);

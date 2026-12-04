@@ -18,8 +18,8 @@ Hero-Foto, nur sparsam für Logo und wichtige Knöpfe.
 |-----------------|--------|
 | `index.html`    | Die ganze Seite (Start, Aktuelles, Preise, Training, Tenniscafe, Galerie, Verein, Kontakt) |
 | `css/style.css` | Gestaltung – Farben stehen ganz oben unter `:root` |
-| `js/main.js`    | Menü fürs Handy, Einblenden beim Scrollen, Galerie-Pfeile, Kontaktformular |
-| `img/`          | Fotos aus der Galerie der alten Seite, verkleinert – außer dem Aufschlag-Foto im Hero (`aufschlag-sandplatz.jpg`), das Lea mitgebracht hat |
+| `js/main.js`    | Menü fürs Handy, Hero-Foto ausrichten, Einblenden beim Scrollen, Galerie-Pfeile, Kontaktformular |
+| `img/`          | Fotos aus der Galerie der alten Seite, verkleinert – außer dem Aufschlag-Foto im Hero (`aufschlag-sandplatz.jpg`), das Lea mitgebracht hat. Wird das Hero-Foto getauscht, müssen die Maße (Hand, Füße, rechte Kante des Spielers) oben in `js/main.js` angepasst werden |
 | `logo/`         | Neues Logo als SVG (quer, hochkant, hell/dunkel, nur Zeichen) + Favicon |
 | `fonts/`        | Schrift Archivo (SIL Open Font License), lokal statt von Google geladen |
 
