@@ -25,7 +25,7 @@ Hero-Foto, nur sparsam für Logo und wichtige Knöpfe.
 
 ## Herkunft der Inhalte
 
-Alle Fakten (Preise, Trainingszeiten, Mannschaften, Heimspiele 2026, Ausschuss,
+Alle Fakten (Preise, Trainingszeiten, Mannschaften, Ausschuss,
 Öffnungszeiten, Kontakt, Downloads) stammen von der alten Seite (Stand 04.12.2026).
 Die PDFs werden weiterhin direkt von tc-steinach.at verlinkt.
 
