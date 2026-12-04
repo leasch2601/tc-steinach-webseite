@@ -144,7 +144,8 @@ button { font: inherit; color: inherit; }
 
 /* ---------- Logo ---------- */
 .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; }
-.brand-mark { width: 42px; height: 42px; flex: none; }
+.brand-mark { width: 42px; height: 42px; flex: none; border-radius: 50%; }
+.footer-cols .brand-mark { width: 60px; height: 60px; }
 .brand-word { display: flex; flex-direction: column; line-height: .86; }
 .brand-word small { font-size: 10px; font-weight: 700; letter-spacing: .24em; }
 .brand-word b { font-size: 23px; font-weight: 900; font-style: italic; font-stretch: 75%; letter-spacing: -.005em; }

@@ -20,8 +20,8 @@ Hero-Foto, nur sparsam für Logo und wichtige Knöpfe.
 | `css/style.css` | Gestaltung – Farben stehen ganz oben unter `:root` |
 | `js/main.js`    | Menü fürs Handy, Hero-Foto ausrichten, Einblenden beim Scrollen, Kontaktformular |
 | `img/`          | Fotos aus der Galerie der alten Seite, verkleinert – außer dem Aufschlag-Foto im Hero (`aufschlag-sandplatz.jpg`), das Lea mitgebracht hat. Wird das Hero-Foto getauscht, müssen die Maße (Hand, Füße, rechte Kante des Spielers) oben in `js/main.js` angepasst werden |
-| `logo/`         | Neues Logo als SVG (quer, hochkant, hell/dunkel, nur Zeichen) + Favicon |
-| `werkzeuge/`    | `platzfarbe.swift`: gleicht die Platzfarbe neuer Fotos an das Button-Orange an (siehe unten) |
+| `logo/`         | **Verwendet:** das alte Vereinslogo als Kreis (`tc-steinach-logo-alt-kreis.png`, Favicon `favicon.png`, Original `altes-logo-original.jpg`). Daneben die gezeichneten Entwürfe (SVG) als Alternative |
+| `werkzeuge/`    | `platzfarbe.swift`: gleicht die Platzfarbe neuer Fotos an das Button-Orange an (siehe unten). `altlogo-kreis.swift`: färbt das alte Logo um und schneidet es als Kreis aus |
 | `fonts/`        | Schrift Archivo (SIL Open Font License), lokal statt von Google geladen |
 
 ## Herkunft der Inhalte
@@ -63,3 +63,17 @@ swiftc -O werkzeuge/platzfarbe.swift -o /tmp/platzfarbe
 /tmp/platzfarbe apply img/neu.jpg img/neu.jpg 18.6 0.74 0.57 0.9 0.6 0.5 0.6
 ```
 
+## Altes Logo als Kreis
+
+Die Seite zeigt das alte Vereinslogo, rund ausgeschnitten: Orange → Red Court `#E2703F`,
+Schwarz (Hintergrund und Schläger) → Tinte `#1C2A36`, Weiß und der gelbe Ball bleiben.
+Neu erzeugen, z. B. in einer anderen Größe (am Mac, im Projektordner):
+
+```
+swiftc -O werkzeuge/altlogo-kreis.swift -o /tmp/altlogo-kreis
+/tmp/altlogo-kreis logo/altes-logo-original.jpg img/logo-kreis.png 192 208 192 228
+```
+
+Die Zahlen am Ende: Bildgröße in Pixeln, Kreismitte (x, y) und Radius im Originalbild.
+Das Original ist nur 378 × 435 Pixel groß – für Druck oder Banner besser die Originaldatei
+des Logos beim Verein anfragen.
