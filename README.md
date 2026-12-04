@@ -39,6 +39,10 @@ sind“, die Kurztexte auf den Karten und die drei Buchungsschritte.
 - **Ligen**: Auf der alten Seite standen Zahlen hinter den Ligen (z. B. „BL2 3“)
   und Ränge ohne klare Zuordnung – hier weggelassen.
 - **Kindertraining**: Keine Zeiten oder Trainer auf der alten Seite.
+  (Die fünf Trainingszeiten auf der Seite sind das Mannschaftstraining – so steht es
+  auf der alten Seite unter „Mannschaften“.)
+- **Neues aus dem Club** nutzt Grafiken statt Fotos. Die Fotos `tenniscafe-aussen.jpg`
+  und `jubilaeum-2024.jpg` liegen noch in `img/`, falls Fotos doch besser passen.
 - **Kontaktformular** öffnet nur das E-Mail-Programm; ein echtes Formular braucht
   einen Server oder Dienst.
 - **Datenschutzerklärung** fehlt (nur die Einverständniserklärung als PDF),
