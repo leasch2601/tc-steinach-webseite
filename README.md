@@ -21,6 +21,7 @@ Hero-Foto, nur sparsam für Logo und wichtige Knöpfe.
 | `js/main.js`    | Menü fürs Handy, Hero-Foto ausrichten, Einblenden beim Scrollen, Galerie-Pfeile, Kontaktformular |
 | `img/`          | Fotos aus der Galerie der alten Seite, verkleinert – außer dem Aufschlag-Foto im Hero (`aufschlag-sandplatz.jpg`), das Lea mitgebracht hat. Wird das Hero-Foto getauscht, müssen die Maße (Hand, Füße, rechte Kante des Spielers) oben in `js/main.js` angepasst werden |
 | `logo/`         | Neues Logo als SVG (quer, hochkant, hell/dunkel, nur Zeichen) + Favicon |
+| `werkzeuge/`    | `platzfarbe.swift`: gleicht die Platzfarbe neuer Fotos an das Button-Orange an (siehe unten) |
 | `fonts/`        | Schrift Archivo (SIL Open Font License), lokal statt von Google geladen |
 
 ## Herkunft der Inhalte
@@ -52,3 +53,14 @@ sind“, die Kurztexte auf den Karten und die drei Buchungsschritte.
 - **Galerie**: Die Karten verlinken vorerst auf die alte Galerie.
 - **Hero-Foto**: Vor der Veröffentlichung klären, ob der Club das Aufschlag-Foto
   verwenden darf (Bildrechte, ggf. Fotograf:in nennen).
+
+## Neue Fotos: Platzfarbe angleichen
+
+Die Platzfarbe auf den Fotos ist an das Orange der Knöpfe (`#E2703F`) angeglichen –
+nur die Platzfläche, Haut, Rasen, Himmel und Trikots bleiben. Für ein neues Foto (am Mac):
+
+```bash
+swiftc -O werkzeuge/platzfarbe.swift -o /tmp/platzfarbe
+/tmp/platzfarbe apply img/neu.jpg img/neu.jpg 18.6 0.74 0.57 0.9 0.6 0.5 0.6
+```
+
