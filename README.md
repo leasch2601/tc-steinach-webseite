@@ -84,3 +84,7 @@ Zum Anschauen am Handy liegt der Entwurf auf GitHub Pages. Damit er nicht in Goo
 auftaucht und nicht mit der echten Vereinsseite verwechselt wird, steht in `index.html` und
 `logo/index.html` `<meta name="robots" content="noindex, nofollow">`. **Vor dem echten
 Start wieder entfernen.**
+
+Handys merken sich Stil und Skript bis zu 10 Minuten. Damit eine neue Version sicher
+ankommt, hängt in `index.html` eine Versionsnummer an `css/style.css?v=…` und
+`js/main.js?v=…` – bei jeder Änderung an CSS oder JS diese Nummer erhöhen.
