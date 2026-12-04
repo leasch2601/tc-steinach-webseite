@@ -297,23 +297,26 @@ body.menu-open { overflow: hidden; }
   background: var(--paper); border: 1px solid var(--line);
   display: flex; flex-direction: column;
 }
-.news-art { aspect-ratio: 16 / 10; display: grid; place-items: center; background: var(--second-soft); color: var(--ink); }
-.news-art--sand { background: var(--sand); }
-.news-art--dark { background: var(--dark); color: #fff; }
-.news-art .cup { width: 46%; height: auto; }
-.fifty { text-align: center; }
-.fifty b { display: block; font-size: clamp(4.6rem, 8vw, 7rem); line-height: .85; }
-.fifty span { display: block; margin-top: 10px; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--second); }
+/* Grafiken: ein durchgehender himmelblauer Tennisplatz über alle drei Karten,
+   darauf weiß gefüllte Motive mit Tinten-Kontur und je ein oranger Logo-Ball */
+.news-art { aspect-ratio: 16 / 10; overflow: hidden; background: var(--second); }
+.news-art svg { display: block; width: 100%; height: 100%; }
+.court line { stroke: #fff; stroke-width: 1.1; stroke-linecap: square; }
+.court .base { stroke-width: 1.6; }
+.court .net { stroke: var(--ink); stroke-opacity: .22; stroke-width: 1.6; }
+.motif { fill: #fff; stroke: var(--ink); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; filter: drop-shadow(0 2.5px 0 rgb(var(--ink-rgb) / .16)); }
+.motif .steam, .motif .spark { fill: none; }
+.motif .ball { fill: var(--accent); }
+.motif .seam { fill: none; stroke-width: 9; }
+.motif text { stroke: none; fill: var(--ink); text-anchor: middle; font-weight: 800; font-style: italic; font-stretch: 85%; font-size: 6.4px; }
+.motif .num { text-anchor: end; font-size: 60px; fill: #fff; stroke: var(--ink); stroke-width: 3; paint-order: stroke; }
+.motif-cap { fill: var(--ink); text-anchor: middle; font-size: 5.4px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .news-body { padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
 .news-meta { display: flex; align-items: center; gap: 10px; font-size: 12.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
 .news-meta .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 .news h3 { font-size: clamp(1.35rem, 1.9vw, 1.6rem); }
 .news p { font-size: 15.5px; color: var(--muted); }
 .news .link-arrow { margin-top: auto; align-self: flex-start; font-size: 15px; }
-.pyramid { display: flex; flex-direction: column; align-items: center; gap: 6px; }
-.pyramid div { display: flex; gap: 6px; }
-.pyramid span { width: 34px; height: 34px; border-radius: 50%; background: var(--ink); display: grid; place-items: center; color: #fff; font-size: 12px; font-weight: 700; }
-.pyramid span.top { background: var(--accent); color: var(--ink); }
 
 .downloads { margin-top: 16px; border-radius: var(--r-lg); background: var(--paper); border: 1px solid var(--line); color: var(--ink); padding: clamp(22px, 3vw, 34px); display: grid; grid-template-columns: minmax(0, 260px) 1fr; gap: 24px 40px; align-items: start; }
 .downloads h3 { font-size: clamp(1.5rem, 2.4vw, 1.9rem); }

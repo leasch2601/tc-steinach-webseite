@@ -41,7 +41,8 @@ sind“, die Kurztexte auf den Karten und die drei Buchungsschritte.
 - **Kindertraining**: Keine Zeiten oder Trainer auf der alten Seite.
   (Die fünf Trainingszeiten auf der Seite sind das Mannschaftstraining – so steht es
   auf der alten Seite unter „Mannschaften“.)
-- **Neues aus dem Club** nutzt Grafiken statt Fotos. Die Fotos `tenniscafe-aussen.jpg`
+- **Neues aus dem Club** nutzt Grafiken statt Fotos: ein himmelblauer Tennisplatz, der
+  sich über alle drei Karten zieht, darauf je ein Motiv mit orangem Logo-Ball. Die Fotos `tenniscafe-aussen.jpg`
   und `jubilaeum-2024.jpg` liegen noch in `img/`, falls Fotos doch besser passen.
 - **Kontaktformular** öffnet nur das E-Mail-Programm; ein echtes Formular braucht
   einen Server oder Dienst.
