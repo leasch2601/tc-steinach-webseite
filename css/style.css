@@ -98,15 +98,13 @@ button { font: inherit; color: inherit; }
 .on-dark .hl { color: var(--second); }
 .hl-second { color: var(--second); }
 
+/* Kennzeichnung über Überschriften: orange unterstrichen wie eine Linie am Platz */
 .label {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 5px 12px 5px 9px;
-  border: 1px solid rgb(var(--ink-rgb) / .22); border-radius: 999px;
-  font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  display: inline-flex; align-items: center;
+  padding-bottom: 6px; border-bottom: 2px solid var(--accent);
+  font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
   line-height: 1.2;
 }
-.label::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
-.on-dark .label { border-color: rgba(255, 255, 255, .3); }
 
 /* ---------- Buttons ---------- */
 .btn {
@@ -312,7 +310,6 @@ body.menu-open { overflow: hidden; }
 .motif-cap { fill: var(--ink); text-anchor: middle; font-size: 5.4px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .news-body { padding: clamp(24px, 2.4vw, 30px) clamp(24px, 2.4vw, 30px) clamp(26px, 2.6vw, 32px); display: flex; flex-direction: column; gap: 14px; flex: 1; }
 .news-meta { display: flex; align-items: center; gap: 10px; font-size: 12.5px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-.news-meta .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 .news h3 { font-size: clamp(1.35rem, 1.9vw, 1.6rem); }
 .news p { font-size: 15.5px; line-height: 1.55; color: var(--muted); }
 .news .link-arrow { margin-top: auto; align-self: flex-start; font-size: 15px; }
