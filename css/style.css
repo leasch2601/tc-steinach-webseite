@@ -585,10 +585,10 @@ body.menu-open { overflow: hidden; }
   }
   .site-header { inset: 8px 0 auto; }
   /* Beim Scrollen: oben ein heller Verlauf, damit über der Menüleiste keine angeschnittenen
-     Inhalte durchschauen. Er endet auf halber Höhe der Menüleiste (8px Abstand + 62px / 2),
-     darunter bleibt die Seite frei. */
+     Inhalte durchschauen. Er reicht genau bis zur Unterkante der Menüleiste (bottom: 0 =
+     Unterkante der Kopfzeile) und ist darunter nicht mehr zu sehen. */
   .site-header::before {
-    content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: -8px; height: 39px;
+    content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: -8px; bottom: 0;
     background: linear-gradient(to bottom, var(--chalk) 0, rgb(251 249 245 / .95) 8px, rgb(251 249 245 / 0) 100%);
     opacity: 0; transition: opacity .3s; pointer-events: none;
   }
