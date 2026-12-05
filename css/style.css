@@ -584,11 +584,12 @@ body.menu-open { overflow: hidden; }
     border: 0; border-radius: 999px; box-shadow: inset 0 0 0 1.5px rgb(var(--ink-rgb) / .25); font-size: 14px;
   }
   .site-header { inset: 8px 0 auto; }
-  /* Beim Scrollen: oben ein heller Verlauf, damit über und knapp unter der Menüleiste
-     keine angeschnittenen Inhalte durchschauen */
+  /* Beim Scrollen: oben ein heller Verlauf, damit über der Menüleiste keine angeschnittenen
+     Inhalte durchschauen. Er endet auf halber Höhe der Menüleiste (8px Abstand + 62px / 2),
+     darunter bleibt die Seite frei. */
   .site-header::before {
-    content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: -8px; height: 104px;
-    background: linear-gradient(to bottom, var(--chalk) 0, rgb(251 249 245 / .92) 24%, rgb(251 249 245 / 0) 100%);
+    content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: -8px; height: 39px;
+    background: linear-gradient(to bottom, var(--chalk) 0, rgb(251 249 245 / .95) 8px, rgb(251 249 245 / 0) 100%);
     opacity: 0; transition: opacity .3s; pointer-events: none;
   }
   .site-header.is-scrolled::before { opacity: 1; }
