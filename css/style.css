@@ -569,12 +569,12 @@ body.menu-open { overflow: hidden; }
   .hero-inner { border-radius: 24px; padding-top: 0; padding-inline: var(--hp); min-height: 0; justify-content: flex-start; }
   .hero-media {
     position: relative; inset: auto; flex: none;
-    width: calc(100% + 2 * var(--hp)); height: min(108vw, 450px);
+    width: calc(100% + 2 * var(--hp)); height: min(118vw, 490px);
     margin: 0 calc(-1 * var(--hp));
   }
   .hero-bg { object-position: 88% 18%; }
   .hero-inner::before {
-    background: linear-gradient(180deg, rgb(243 237 228 / 0) 0, rgb(243 237 228 / 0) min(73vw, 305px), var(--sand) min(96vw, 400px));
+    background: linear-gradient(180deg, rgb(243 237 228 / 0) 0, rgb(243 237 228 / 0) min(77vw, 325px), var(--sand) min(100vw, 420px));
   }
   .hero-content { margin-top: max(-62px, -12vw); }
   .hero-actions { flex-direction: column; align-items: stretch; gap: 10px; margin-top: 24px; }
